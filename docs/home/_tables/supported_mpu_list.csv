@@ -7,7 +7,7 @@ RZ/G2UL,✓,✓,✓^[*3](#tf:3)^{: #tfref:3 },✓ (HMI SDK),
 RZ/FIVE,,✓,,,
 RZ/G3S,✓,✓,✓^[*3](#tf:3)^{: #tfref:3 },,
 RZ/G3E,^[*2](#tf:2)^{: #tfref:2 },✓,✓,✓ (HMI SDK),
-RZ/G3L,✓,,,✓ (HMI SDK),
+RZ/G3L,✓,,,✓ (HMI SDK),✓
 RZ/V2M,,✓,,,
 RZ/V2MA,,✓,,,
 RZ/V2L,^[*2](#tf:2)^{: #tfref:2 },✓,✓^[*3](#tf:3)^{: #tfref:3 },✓ (AI SDK),
