@@ -10,7 +10,7 @@ banners:
       - name: RZ/G
         supported: true
       - name: RZ/V
-        supported: false
+        supported: true
       - name: RZ/T
         supported: true
       - name: RZ/N
@@ -71,7 +71,7 @@ banners:
     url: https://renesas-rz.github.io/rz_aosp/
     mpu:
       - name: RZ/G
-        supported: false
+        supported: true
       - name: RZ/V
         supported: true
     description: Software package based on AOSP with development tools, system libraries, and graphics and multimedia support.
